@@ -104,7 +104,12 @@ class HubScene extends Phaser.Scene {
 
     // Click to transition
     rect.on('pointerdown', () => {
-      transitionToScene(this, targetScene, { type: 'fade', duration: 300 });
+      // If Battle Gate, send enemy type to combat scene
+      if (hotspot.key === 'battle_gate') {
+        this.scene.start(targetScene, { enemyType: 'slime' });
+      } else {
+        transitionToScene(this, targetScene, { type: 'fade', duration: 300 });
+      }
     });
   }
 }
