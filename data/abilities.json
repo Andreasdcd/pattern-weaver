@@ -1,0 +1,27 @@
+{
+  "basic_attack": {
+    "id": "basic_attack",
+    "name": "Attack",
+    "description": "A basic attack",
+    "mpCost": 0,
+    "damageMultiplier": 1.0,
+    "unlockLevel": 1
+  },
+  "power_strike": {
+    "id": "power_strike",
+    "name": "Power Strike",
+    "description": "A powerful blow",
+    "mpCost": 10,
+    "damageMultiplier": 1.5,
+    "unlockLevel": 3
+  },
+  "defend": {
+    "id": "defend",
+    "name": "Defend",
+    "description": "Reduce incoming damage by 50%",
+    "mpCost": 0,
+    "effect": "defense_boost",
+    "value": 0.5,
+    "unlockLevel": 1
+  }
+}

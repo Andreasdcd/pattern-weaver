@@ -1,0 +1,33 @@
+{
+  "weapons": [
+    {
+      "id": "wooden_sword",
+      "name": "Wooden Sword",
+      "type": "weapon",
+      "rarity": "common",
+      "stats": { "attack": 5 },
+      "price": 10,
+      "description": "A simple training sword"
+    },
+    {
+      "id": "iron_sword",
+      "name": "Iron Sword",
+      "type": "weapon",
+      "rarity": "common",
+      "stats": { "attack": 12 },
+      "price": 50,
+      "description": "A sturdy iron blade"
+    }
+  ],
+  "armor": [
+    {
+      "id": "leather_armor",
+      "name": "Leather Armor",
+      "type": "armor",
+      "rarity": "common",
+      "stats": { "defense": 3 },
+      "price": 15,
+      "description": "Basic protection"
+    }
+  ]
+}

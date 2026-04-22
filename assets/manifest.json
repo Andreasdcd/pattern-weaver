@@ -1,0 +1,66 @@
+{
+  "version": "0.1.0",
+  "sprites": {
+    "player": {
+      "type": "placeholder",
+      "shape": "square",
+      "color": "PLAYER",
+      "size": { "width": 40, "height": 40 },
+      "description": "Player character - blue square"
+    },
+    "slime": {
+      "type": "placeholder",
+      "shape": "circle",
+      "color": "ENEMY_SLIME",
+      "size": { "diameter": 30 },
+      "description": "Slime enemy - green circle"
+    },
+    "wolf": {
+      "type": "placeholder",
+      "shape": "rectangle",
+      "color": "ENEMY_WOLF",
+      "size": { "width": 50, "height": 30 },
+      "description": "Wolf enemy - brown rectangle"
+    },
+    "goblin": {
+      "type": "placeholder",
+      "shape": "triangle_rectangle",
+      "color": "ENEMY_GOBLIN",
+      "size": { "width": 40, "height": 50 },
+      "description": "Goblin enemy - purple with pointed head"
+    }
+  },
+  "ui": {
+    "panel": {
+      "type": "placeholder",
+      "shape": "rectangle",
+      "color": "UI_MID",
+      "borderColor": "UI_ACCENT",
+      "description": "UI panel with dark background and accent border"
+    },
+    "healthBar": {
+      "type": "placeholder",
+      "color": "HEALTH",
+      "description": "Health bar - red foreground"
+    },
+    "manaBar": {
+      "type": "placeholder",
+      "color": "MANA",
+      "description": "Mana bar - blue foreground"
+    }
+  },
+  "audio": {
+    "sfx": {
+      "placeholder": true,
+      "status": "not_implemented"
+    },
+    "music": {
+      "placeholder": true,
+      "status": "not_implemented"
+    }
+  },
+  "fonts": {
+    "placeholder": true,
+    "status": "not_implemented"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "slime": {
+    "id": "slime",
+    "name": "Slime",
+    "description": "A bouncing blob of goo",
+    "stats": {
+      "hp": 30,
+      "attack": 5,
+      "defense": 2
+    },
+    "rewards": {
+      "xp": 10,
+      "gold": 5
+    },
+    "ai": {
+      "attackChance": 0.8,
+      "defendChance": 0.2
+    }
+  },
+  "wolf": {
+    "id": "wolf",
+    "name": "Wolf",
+    "description": "A fierce predator",
+    "stats": {
+      "hp": 50,
+      "attack": 12,
+      "defense": 4
+    },
+    "rewards": {
+      "xp": 20,
+      "gold": 12
+    },
+    "ai": {
+      "attackChance": 0.9,
+      "defendChance": 0.1
+    }
+  },
+  "goblin": {
+    "id": "goblin",
+    "name": "Goblin",
+    "description": "A cunning creature",
+    "stats": {
+      "hp": 40,
+      "attack": 8,
+      "defense": 6
+    },
+    "rewards": {
+      "xp": 30,
+      "gold": 20
+    },
+    "ai": {
+      "attackChance": 0.7,
+      "defendChance": 0.3
+    }
+  }
+}
